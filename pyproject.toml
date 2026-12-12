@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptivedoe"
+version = "1.0.0"
+description = "Active learning and adaptive simulation design experiments"
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy==2.2.6", "scipy==1.15.3", "scikit-learn==1.7.2", "pandas==2.3.3", "matplotlib==3.10.7"]
+
+[project.optional-dependencies]
+advanced = ["torch==2.9.1", "botorch==0.16.1", "gpytorch==1.14.3", "SALib==1.5.2"]
+
+[project.scripts]
+adoe-benchmark = "adoe.experiment:main"
+
+[tool.setuptools.packages.find]
+include = ["adoe*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "initial": 16,
+  "budget": 32,
+  "pool_size": 2048,
+  "benchmarks": [
+    "branin",
+    "hartmann6",
+    "engineering10"
+  ],
+  "test_seed": 9001,
+  "test_count": 512,
+  "python": "3.11.14",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seconds": 66.02787919997354,
+  "samples_sha256": "25451c65e7bf0662409a327a65292c98da274b8cc7478cf45c949e5231dfbbb8"
+}

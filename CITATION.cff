@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software and the benchmark references in README.md."
+title: "adaptivedoe"
+version: 1.0.0
+authors:
+  - name: TNSPRADYUMNA
+license: MIT
+repository-code: "https://github.com/TNSPRADYUMNA/adaptivedoe"
